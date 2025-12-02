@@ -12,6 +12,7 @@ public class VentanaPrincipal extends JFrame {
         JTabbedPane tabs = new JTabbedPane();
 
         tabs.addTab("Método Simplex", new PanelSimplex());
+        tabs.add("Gran M", new PanelGranM());
         tabs.addTab("Método Gráfico (2 variables)", new PanelGrafico());
 
         add(tabs, BorderLayout.CENTER);
